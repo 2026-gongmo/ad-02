@@ -219,7 +219,18 @@ export default function App() {
             </Box>
           </Box>
 
-          <Box sx={{ flex: 1, overflowY: 'auto', mt: 1 }}>
+          <Box
+            sx={{
+              flex: 1,
+              overflowY: 'auto',
+              mt: 1,
+              scrollbarWidth: 'none',
+              msOverflowStyle: 'none',
+              '&::-webkit-scrollbar': {
+                display: 'none',
+              },
+            }}
+          >
             {navGroups.map((group) => (
               <Box key={group.title} sx={{ mb: 1 }}>
                 <Typography
